@@ -1,0 +1,6 @@
+{
+  "name": "PlantCare",
+  "description": "Smart plant care dashboard with real-time ESP32 monitoring, historic growth analysis, custom watering thresholds, and AI-powered care insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
